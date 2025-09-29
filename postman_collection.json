@@ -1,0 +1,100 @@
+{
+	"info": {
+		"_postman_id": "1f3bf4da-77f1-4f20-8aaf-97ef2de9fea6",
+		"name": "ONG Connect API - Integração",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39997869"
+	},
+	"item": [
+		{
+			"name": "1. GET - Consultar Estoque",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/integracao/estoque",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"integracao",
+						"estoque"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "2. POST - Nova Doacao (Sucesso)",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"tipo\": \"Livros\",\r\n    \"quantidade\": 15\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/integracao/doacao",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"integracao",
+						"doacao"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "3. POST - Teste de Erro (400)",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"tipo\": \"Produtos de Limpeza\",\r\n    \"quantidade\": 0 \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/integracao/doacao",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"integracao",
+						"doacao"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
